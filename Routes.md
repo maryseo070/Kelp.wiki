@@ -3,16 +3,13 @@
 ### Coral Reefs -
 - GET /api/reefs
 - GET /api/reefs/:id
-- GET /api/reefs/reviews/:id
-- GET /api/reefs/photos/:id 
-- POST /api/reefs/reviews
-- POST /api/reefs/photos
+- POST /api/reefs/:id/reviews
+- POST /api/reefs/:id/photos
 
 ### Users - 
 - POST /api/users (sign up)
 
 ### Reviews -
-- GET /api/reviews/photos/:id
 - POST /api/reviews
 
 
