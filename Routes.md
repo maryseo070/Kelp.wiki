@@ -1,12 +1,12 @@
 # Rails Routes:
 
 ### Coral Reefs -
-- GET /api/coralReefs
-- GET /api/coralReefs/:id
-- GET /api/coralReefs/reviews/:id
-- GET /api/coralReefs/photos/:id 
-- POST /api/coralReefs/reviews
-- POST /api/coralReefs/photos
+- GET /api/reefs
+- GET /api/reefs/:id
+- GET /api/reefs/reviews/:id
+- GET /api/reefs/photos/:id 
+- POST /api/reefs/reviews
+- POST /api/reefs/photos
 
 ### Users - 
 - POST /api/users (sign up)
@@ -20,8 +20,8 @@
 
 - /login 
 - /signup
-- /coralReefIndex
+- /reefIndex
 - /users/:userId
 - /reviews/new
-- /coralReef/coralReefId
+- /reef/reefId
 
