@@ -1,4 +1,4 @@
-`{
+
   entities: {
     coral_reefs: {
       1: {
@@ -9,7 +9,7 @@
         img_url: ["http://stuff"],
         description: "beautiful reef!"
       }
-    }`
+    }
 
     reviews: {
       33: {
@@ -38,7 +38,7 @@
     erros: {
       login: ["Incorrect username/password combination"],
       sign_up: ["Invalid email or password"],
-      review_form: ["Empty rating textbox"]
+      review_form: ["Empty rating text box"]
     }
   }
 
@@ -46,4 +46,3 @@
     id: 493,
     username: "physsh"
   }
-}`
