@@ -1,4 +1,4 @@
-Coral Reefs:
+## Coral Reefs:
 - t.integer: id
 - t.string: location
 - t.string: name 
@@ -6,14 +6,14 @@ Coral Reefs:
     - reviews
     - photos 
 
-Photos:
+## Photos:
 - t.integer: id
 - t.string: img_url
   belongs to:
     - user 
     - review
 
-Reviews:
+## Reviews:
 - t.integer: id
 - t.string: title
 - t.string: body
@@ -21,7 +21,7 @@ Reviews:
     - author
     - coral reef 
 
-imageable polymorphic table:
+## imageable polymorphic table:
 - t.string: name
 - t.integer: imageable_id
 - t.string: imageable_type
