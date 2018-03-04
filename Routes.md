@@ -9,8 +9,6 @@
 ### Users - 
 - POST /api/users (sign up)
 
-### Reviews -
-- POST /api/reviews
 
 
 # Front End Routes:
