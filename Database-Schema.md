@@ -1,28 +1,28 @@
 Coral Reefs:
-- id
-- location
-- name 
+- t.integer: id
+- t.string: location
+- t.string: name 
   has many:
     - reviews
     - photos 
 
 Photos:
-- id
-- img_url
+- t.integer: id
+- t.string: img_url
   belongs to:
     - user 
     - review
 
 Reviews:
-- id
-- title
-- body
+- t.integer: id
+- t.string: title
+- t.string: body
   belongs to:
     - author
     - coral reef 
 
 imageable polymorphic table:
-- name
-- imageable_id
-- imageable_type
+- t.string: name
+- t.integer: imageable_id
+- t.string: imageable_type
   
