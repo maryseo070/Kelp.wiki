@@ -53,8 +53,8 @@
   - username
   - profile picture
   - location
-  - # friends
-  - # reviews
+  - number of friends
+  - number of reviews
 - New Review form
   - start your review(fill in stars - links to review form)
 
