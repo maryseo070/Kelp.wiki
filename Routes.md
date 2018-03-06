@@ -19,7 +19,6 @@
 - /login 
 - /signup
 - /reefIndex
-- /users/:userId
 - /reviews/new
 - /reef/reefId
 
