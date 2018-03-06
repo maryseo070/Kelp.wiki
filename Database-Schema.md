@@ -16,7 +16,6 @@
 
 ## Photos:
 - t.integer: id
-- t.string: img_url
 - belongs to:
     - user 
     - review
