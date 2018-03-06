@@ -9,6 +9,9 @@
 ### Users - 
 - POST /api/users (sign up)
 
+### Session - 
+- POST /api/session
+- DESTROY /api/session
 
 
 # Front End Routes:
