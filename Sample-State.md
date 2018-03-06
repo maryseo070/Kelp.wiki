@@ -6,8 +6,8 @@
         lat: 41.34353462546246,
         lng:-58.24378923742342,
         title: "Cool Reef!",
-        img_url: ["http://stuff"],
-        description: "beautiful reef!"
+        description: "beautiful reef!", 
+        reviewIds: [32, 86, 435, 85, 1]
       }
     }
 
@@ -16,15 +16,15 @@
         id: 324,
         title: "pacific ocean",
         body: "blah blah",
-        date: '1/2/18'
+        date: '1/2/18', 
+        authorID: 78
       }
     }
 
     users: {
       56: {
         id: 22,
-        username: "flounder",
-        img_url: 'http stuff',
+        username: "flounder"
       }
     }
 
