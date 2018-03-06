@@ -2,14 +2,22 @@
 - t.integer: id
 - t.string: location
 - t.string: name 
-  has many:
+- has many:
     - reviews
     - photos 
+
+## Users:
+- t.string: username
+- t.integer: id
+- t.string: email 
+- t.string: password_digest
+- t.string: session_token
+- t.timestamps
 
 ## Photos:
 - t.integer: id
 - t.string: img_url
-  belongs to:
+- belongs to:
     - user 
     - review
 
@@ -17,7 +25,7 @@
 - t.integer: id
 - t.string: title
 - t.string: body
-  belongs to:
+- belongs to:
     - author
     - coral reef 
 
