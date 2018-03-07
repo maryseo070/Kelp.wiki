@@ -1,6 +1,7 @@
 ## Coral Reefs:
 - t.integer: id
-- t.string: location
+- t.integer: latitude
+- t.integer: longitude
 - t.string: name 
 - has many:
     - reviews
