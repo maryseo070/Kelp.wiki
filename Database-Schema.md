@@ -7,7 +7,7 @@
     - photos 
 
 ## Users:
-- t.string: username
+- t.string: email
 - t.integer: id
 - t.string: email 
 - t.string: password_digest
